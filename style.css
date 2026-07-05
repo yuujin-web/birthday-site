@@ -1,0 +1,171 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Courier New", monospace;
+  background: #f4ead7;
+  color: #222;
+}
+
+.rec {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  color: red;
+  font-weight: bold;
+  z-index: 10;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: repeating-linear-gradient(
+    0deg,
+    #f4ead7,
+    #f4ead7 4px,
+    #eadfc9 5px
+  );
+  text-align: center;
+  padding: 30px;
+}
+
+.dots span {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  margin: 6px;
+}
+
+.dots span:nth-child(1) { background: #e63946; }
+.dots span:nth-child(2) { background: #457b9d; }
+.dots span:nth-child(3) { background: #f4c430; }
+
+.episode {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+}
+
+h1 {
+  font-size: 48px;
+  line-height: 1.2;
+}
+
+h1 strong {
+  font-size: 64px;
+  color: #b12a34;
+}
+
+.subtitle {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+button {
+  background: #222;
+  color: white;
+  border: none;
+  padding: 14px 22px;
+  margin: 8px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 15px;
+  font-family: inherit;
+}
+
+button:hover {
+  background: #b12a34;
+  transform: scale(1.05);
+}
+
+.card {
+  width: 88%;
+  max-width: 760px;
+  margin: 50px auto;
+  background: white;
+  border: 3px solid #222;
+  box-shadow: 8px 8px 0 #222;
+  padding: 30px;
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+.question {
+  font-weight: bold;
+}
+
+.review p {
+  font-size: 18px;
+}
+
+.file {
+  background: #fffaf0;
+}
+
+.letter {
+  background: #fff5f7;
+  line-height: 1.8;
+}
+
+.quiz {
+  text-align: center;
+}
+
+#answer {
+  font-size: 24px;
+  font-weight: bold;
+  color: #b12a34;
+}
+
+.ending {
+  min-height: 80vh;
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.ending h2 {
+  font-size: 42px;
+}
+
+.ending h3 {
+  font-size: 30px;
+}
+
+.confetti {
+  position: fixed;
+  top: -20px;
+  font-size: 24px;
+  animation: fall 3s linear forwards;
+  z-index: 999;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(720deg);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 34px;
+  }
+
+  h1 strong {
+    font-size: 46px;
+  }
+
+  .card {
+    width: 90%;
+    padding: 22px;
+  }
+}
